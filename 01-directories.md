@@ -144,6 +144,7 @@ Sorted by Domain Rank (highest first). ✅ = Free | 💰 = Paid
 | Romanian Startups | ✅ Free | 45 | [Link](https://www.romanianstartups.com) |
 | MarsX | ✅ Free | 44 | [Link](https://www.marsx.dev/ai-startups) |
 | The AI Navigator | ✅ Free | 44 | [Link](https://www.theainavigator.com/submit-an-ai-tool) |
+| Stepthrough | ✅ Free | 44 | [Link](https://ynteractive.com/content/ai-tools/submit) |
 | AI Center | 💰 Paid | 43 | [Link](https://aicenter.ai/submit-tools) |
 | Launched | ✅ Free | 43 | [Link](https://launched.io/SubmitStartup) |
 | StartupBase | ✅ Free | 43 | [Link](https://startupbase.io) |
