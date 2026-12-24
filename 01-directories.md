@@ -61,6 +61,7 @@ Sorted by Domain Rank (highest first). ✅ = Free | 💰 = Paid
 | All Top Startups | 💰 Paid | 73 | [Link](https://alltopstartups.com/directory/submit-startup/) |
 | Side Projectors | ✅ Free | 73 | [Link](https://sideprojectors.com) |
 | Crowd Reviews | ✅ Free | 72 | [Link](https://crowdreviews.com) |
+| Tool Index | ✅ Free (link back) / 💰 from $19.99 | 71 | [Link](https://toolindex.net/submit) |
 | Toolify.ai | 💰 Paid | 70 | [Link](https://www.toolify.ai/submit) |
 | Future Tools | ✅ Free | 70 | [Link](https://www.futuretools.io/submit-a-tool) |
 | Somuch | 💰 Paid | 70 | [Link](https://somuch.com) |
