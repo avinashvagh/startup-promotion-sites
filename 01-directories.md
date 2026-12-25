@@ -224,6 +224,7 @@ Sorted by Domain Rank (highest first). ✅ = Free | 💰 = Paid
 | AI Best Top | ✅ Free | 20 | [Link](https://www.aibesttop.com) |
 | Best Of AI | 💰 Paid | 20 | [Link](https://bestofai.com) |
 | MakerMove | 💰 Paid | 20 | [Link](https://www.makermove.com/tools) |
+| Push my project | ✅ Free | 20 | [Link](https://pushmyproject.com/submit) |
 | AI Search | 💰 Paid | 19 | [Link](https://ai-search.io/submit) |
 | MavTools | 💰 Paid | 19 | [Link](https://mavtools.com/list-my-tool) |
 | Tool Scout | ✅ Free | 18 | [Link](https://toolscout.ai/submit) |
