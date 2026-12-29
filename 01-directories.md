@@ -237,3 +237,6 @@ Sorted by Domain Rank (highest first). ✅ = Free | 💰 = Paid
 | Liaise Platform | ✅ Free | 37 | [Link](https://liaiseplatform.com) |
 | Tech Pluto | ✅ Free | 64 | [Link](https://www.techpluto.com/submit-startup/) |
 | Public Prompts | 💰 Paid: US$19.99 once plus applicable tax | Not measured | [Link](https://www.publicprompts.art/submit) |
+| Agent Index | ✅ Free to submit, paid options | Not measured | [Link](https://aiagentindex.com/get-listed/) |
+| itjustclicked | ✅ Free to submit, paid options | Not measured | [Link](https://itjustclicked.com/get-listed) |
+| Lister | ✅ Free to submit, paid options | Not measured | [Link](https://www.lister.ai/companies) |
